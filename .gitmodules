@@ -8,3 +8,6 @@
 [submodule "epifitter"]
 	path = epifitter
 	url = https://github.com/alvesks/epifitter
+[submodule "windcut"]
+	path = windcut
+	url = https://github.com/alvesks/windcut
